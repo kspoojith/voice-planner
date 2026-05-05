@@ -1,0 +1,125 @@
+# Tripfactory AI Configuration
+tripfactory:
+  ai:
+    key: ${TRIPFACTORY_AI_KEY}
+  openweathermap:
+    key: ${OPENWEATHER_API_KEY}
+  groq:
+    key: ${GROQ_API_KEY}
+  bria:
+    key: ${BRIA_API_KEY}
+  tugo:
+    key: ${TUGO_API_KEY}
+
+# OpenTripMap config
+opentripmap:
+  api:
+    key: ${OPENTRIPMAP_API_KEY}
+  base:
+    url: https://api.opentripmap.com/0.1/en
+
+# Server Configuration
+server:
+  port: 8080
+
+# Nearby Places Configuration
+nearby:
+  search:
+    radius-meters: 3000
+    max-results: 20
+  osm:
+    tags:
+      - tourism
+      - amenity
+      - leisure
+      - historic
+      - natural
+    tourist-amenities:
+      - restaurant
+      - cafe
+      - bar
+      - pub
+      - food_court
+      - ice_cream
+      - fast_food
+      - theatre
+      - cinema
+      - arts_centre
+      - museum
+      - gallery
+      - library
+      - marketplace
+      - place_of_worship
+    excluded-amenities:
+      - bank
+      - atm
+      - police
+      - post_office
+      - pharmacy
+      - clinic
+      - hospital
+      - school
+      - college
+      - university
+      - fuel
+      - car_wash
+      - parking
+      - veterinary
+      - dentist
+      - doctors
+      - fire
+
+# Weather Configuration
+weather:
+  outdoor-blocking:
+    - RAIN
+    - SNOW
+    - THUNDERSTORM
+  hot-avoid:
+    - TREKKING
+    - HIKING
+    - CLIMBING
+  cold-avoid:
+    - BEACH
+    - WATER_SPORTS
+
+# Traveler Configuration
+traveler:
+  family:
+    min-rating: 4.0
+    avoid-types:
+      - night_club
+      - bar
+      - casino
+    prefer-types:
+      - park
+      - zoo
+      - museum
+  solo:
+    min-rating: 3.5
+    prefer-types:
+      - cafe
+      - museum
+      - library
+  couple:
+    min-rating: 4.0
+    prefer-types:
+      - restaurant
+      - cafe
+      - spa
+  friends:
+    min-rating: 3.5
+    prefer-types:
+      - bar
+      - restaurant
+      - movie_theater
+
+# Geocoding Configuration
+geocoding:
+  nominatim:
+    url: https://nominatim.openstreetmap.org
+
+# Overpass API Configuration
+overpass:
+  api:
+    url: https://overpass-api.de/api/interpreter
